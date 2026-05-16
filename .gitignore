@@ -1,0 +1,76 @@
+# Секреты и локальная конфигурация
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+coverage.xml
+*.cover
+*.py,cover
+
+# Виртуальные окружения
+.venv/
+venv/
+ENV/
+env/
+
+# IDE и ОС
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+/tmp/
+
+# Голос / медиа (временные файлы при отладке)
+*.wav
+*.ogg
+*.mp3
+
+# Крупный внешний датасет (опционально; в репозитории — data/sample_dialogues.txt)
+dialogues.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Переобученная модель (в репозитории лежит готовая data/intent_model.pkl;
+# раскомментируйте, если не хотите коммитить свою локальную версию)
+# data/intent_model.pkl
