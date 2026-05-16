@@ -136,31 +136,7 @@ python scripts/generate_sample_dialogues.py
 python train_intent_model.py
 ```
 
-## Публикация на GitHub
-
-```bash
-git add .
-git commit -m "Initial commit: SkyLine Bot coursework"
-git remote add origin https://github.com/<ваш-логин>/<имя-репо>.git
-git push -u origin main
-```
-
-Не добавляйте в репозиторий `.env`, `.venv` и полный `dialogues.txt` — они перечислены в `.gitignore`.
-
 ## Документация API
 
 - [Aviasales Data API (Travelpayouts)](https://support.travelpayouts.com/hc/ru/articles/203956163)
 - [python-telegram-bot](https://docs.python-telegram-bot.org/)
-
-## Устранение неполадок
-
-| Проблема | Что сделать |
-|----------|-------------|
-| `Timed out` при старте Telegram | VPN, увеличить `TELEGRAM_HTTP_TIMEOUT` |
-| Нет блока с ценами | Проверить `TRAVELPAYOUTS_TOKEN`, даты и направление |
-| Голос не распознаётся | `brew install ffmpeg`, перезапустить бота |
-| Долгий первый запуск | Обучение модели или загрузка справочника городов |
-
-## Лицензия
-
-Учебный проект. При публикации укажите авторство в соответствии с требованиями вашего вуза.
